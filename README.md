@@ -1,8 +1,8 @@
 # Dotnet Outdated Action
 
-[![Test](https://github.com/stphnwlsh/dotnet-outdated-action/actions/workflows/test.yml/badge.svg)](https://github.com/stphnwlsh/dotnet-outdated-action/actions/workflows/test.yml)
-[![Release](https://img.shields.io/github/v/release/stphnwlsh/dotnet-outdated-action?sort=semver)](https://github.com/stphnwlsh/dotnet-outdated-action/releases)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Build Pipeline](https://img.shields.io/github/actions/workflow/status/stphnwlsh/dotnet-outdated-action/test.yml?branch=main&label=Build%20Pipeline&logo=github&style=for-the-badge)](https://github.com/stphnwlsh/dotnet-outdated-action/actions/workflows/test.yml)
+[![Release](https://img.shields.io/github/v/release/stphnwlsh/dotnet-outdated-action?sort=semver&label=Release&logo=github&style=for-the-badge)](https://github.com/stphnwlsh/dotnet-outdated-action/releases)
+[![License](https://img.shields.io/github/license/stphnwlsh/dotnet-outdated-action?label=License&style=for-the-badge)](LICENSE)
 
 A GitHub Action that upgrades every outdated NuGet package in your .NET solution in one go. It installs the excellent [dotnet outdated](https://github.com/dotnet-outdated/dotnet-outdated) tool, runs it with `--upgrade` and tells you whether anything changed, so the next step in your workflow can build it, test it and open one tidy pull request.
 
